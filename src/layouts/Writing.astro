@@ -1,0 +1,88 @@
+---
+import { getImage } from 'astro:assets';
+import portrait from '../assets/patrick-marcotte.webp';
+import type { WritingMetadata } from '../lib/writing';
+import '../styles.css';
+
+interface Props { frontmatter: WritingMetadata }
+const { title, description, published, updated } = Astro.props.frontmatter;
+const home = new URL('/', Astro.site).href;
+const canonical = new URL(Astro.url.pathname.replace(/\/$/, ''), Astro.site).href;
+const image = await getImage({ src: portrait, width: 640, format: 'jpg' });
+const imageURL = new URL(image.src, Astro.site).href;
+const pageTitle = `${title} | Patrick Marcotte`;
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': `${canonical}#article`,
+  url: canonical,
+  headline: title,
+  description,
+  datePublished: published,
+  ...(updated ? { dateModified: updated } : {}),
+  inLanguage: 'en-US',
+  image: imageURL,
+  author: { '@type': 'Person', '@id': `${home}#person`, name: 'Patrick Marcotte', url: home },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F6F7F5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101513" media="(prefers-color-scheme: dark)" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Patrick Marcotte" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href={canonical} />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Patrick Marcotte" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={imageURL} />
+    <meta property="og:image:alt" content="Patrick Marcotte" />
+    <meta property="article:published_time" content={published} />
+    {updated && <meta property="article:modified_time" content={updated} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageURL} />
+    <meta name="twitter:image:alt" content="Patrick Marcotte" />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData).replace(/</g, '\\u003c')} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="wrap">
+      <nav aria-label="Home"><a href="/">Patrick Marcotte</a></nav>
+      <main id="main-content" tabindex="-1">
+        <article>
+          <h1>{title}</h1>
+          <p class="byline">Patrick Marcotte · <time datetime={published}>{published}</time>{updated && <> · Updated <time datetime={updated}>{updated}</time></>}</p>
+          <div class="prose"><slot /></div>
+        </article>
+      </main>
+      <footer><a href="/">Patrick Marcotte</a> · St. Paul, Minnesota</footer>
+    </div>
+  </body>
+</html>
+<style>
+  article { display: grid; gap: 1.5rem; min-width: 0; }
+  h1 { font-size: clamp(2rem, 7vw, 3.5rem); line-height: 1.1; }
+  .byline { font: 0.8rem/1.6 var(--mono); color: var(--muted); }
+  .prose { overflow-wrap: anywhere; }
+  .prose :global(> * + *) { margin-top: 1.25rem; }
+  .prose :global(h2), .prose :global(h3) { margin-top: 2.5rem; }
+  .prose :global(img) { max-width: 100%; height: auto; }
+  .prose :global(pre) { overflow-x: auto; padding: 1rem; }
+</style>

@@ -54,16 +54,18 @@ npx vercel deploy --prod --scope patrick-marcotte
 - `src/assets/places.svg` — original map geometry and numbered markers from the updated HTML.
 - `src/data/places.json` — the seven place descriptions, in route order; keep marker indices in the SVG in sync if changing the route.
 - `src/components/Questions.astro` and `src/data/questions.json` — native expandable FAQs. The page generates FAQ structured data from this same content to keep it in sync.
-- `src/data/person.json` — biographical structured data from the updated HTML.
+- `src/data/person.json` — Person identity, current roles, advisory affiliation, and educational credentials.
+- `src/data/organizations.json` — distinct Lessi, Dirigo, Global Schools Group, Copyline, and ChartPeople identities and relationships.
+- `src/layouts/Writing.astro` and `src/lib/writing.ts` — native Markdown publishing foundation; only real articles create homepage links and sitemap entries. See [publishing original writing](docs/writing.md).
 - `src/assets/patrick-marcotte.webp` — optimized square portrait from `Friendly Modern Professional Headshot.png`, with source metadata removed. Astro generates responsive images and the social-sharing JPEG. The opening pairs the circular portrait with the name, with the introduction spanning the row below.
 - `public/favicon.png` — transparent 96×96 PM browser icon derived from `pm_icon.png`; bump the favicon URL version in `src/pages/index.astro` when replacing it to refresh browser caches.
 - `public/apple-touch-icon.png` — original opaque personal-brand icon for Apple home screens.
 
-The original wording and source links are retained; those biographical claims and external sources have not been independently verified.
+The design, opening, section IDs, and existing source links are retained. See [the professional-history audit and evidence register](docs/career-evidence.md) for verified public sources, first-person claims, retrieval limitations, and specific dates/scope that still need Patrick’s confirmation. Company-scale figures are not claims of individual attribution.
 
 ## Search discovery
 
-`src/pages/robots.txt.ts` and `src/pages/sitemap.xml.ts` generate crawl-discovery files from Astro's canonical `site` setting. The sitemap lists only the homepage. Homepage metadata includes a search title, social portrait, and linked Person/ProfilePage JSON-LD alongside the FAQ data.
+`src/pages/robots.txt.ts` and `src/pages/sitemap.xml.ts` generate crawl-discovery files from Astro's canonical `site` setting. The sitemap currently lists only the homepage; finished Markdown writing pages are added automatically when published. Homepage metadata includes a search title, social portrait, and linked Person/ProfilePage JSON-LD alongside the FAQ and venture data.
 
 ```sh
 npm run build && npm run test:seo
@@ -94,6 +96,6 @@ After future site changes, review `git status` and the diff, then commit and pus
 
 ## Previous site material
 
-`src/content/`, `archive/media/`, the root image files, and the content-generation scripts are retained for possible reuse. They are not displayed or copied into the new site's build. `.vercelignore` also excludes them from CLI uploads. The old React UI and `/transcript/:id` routes have been retired.
+The retired material in `src/content/`, `archive/media/`, the root image files, and the content-generation scripts is retained for possible reuse. They are not displayed or copied into the new site's build. `.vercelignore` also excludes them from CLI uploads. The old React UI and `/transcript/:id` routes have been retired.
 
 The optional `transcribe` and `generate:work-example` commands belong to the previous content workflow and are not needed to develop or deploy this site. Their historical paths still reference `public/media/`; adapt those paths if reusing the archived material.

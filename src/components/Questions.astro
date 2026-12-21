@@ -5,10 +5,11 @@ import questions from '../data/questions.json';
 <section aria-labelledby="faq">
   <h2 id="faq">Questions people ask</h2>
   <div class="faq">
-    {questions.map(({ question, paragraphs }) => (
+    {questions.map(({ question, paragraphs, sources }) => (
       <details>
         <summary>{question}</summary>
         {paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+        {sources && <div class="srcs">{sources.map(({ label, url }) => <a class="src" href={url}>{label}</a>)}</div>}
       </details>
     ))}
   </div>
@@ -41,4 +42,5 @@ import questions from '../data/questions.json';
   details[open] summary::after { content: "\2013"; }
   summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   details p { padding-bottom: 1rem; font-size: 1.05rem; }
+  .srcs { padding-bottom: 1rem; }
 </style>

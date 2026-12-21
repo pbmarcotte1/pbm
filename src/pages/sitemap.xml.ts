@@ -1,13 +1,12 @@
 import type { APIRoute } from 'astro';
+import { writing } from '../lib/writing';
 
-// This is a one-page site. Add only canonical, indexable pages as it grows.
-// Omit lastmod rather than misleadingly changing it with every deployment.
+// Only real pages. No empty writing index, section anchors, or fabricated lastmod.
+const xml = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export const GET: APIRoute = ({ site }) => new Response(
   `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>${new URL('/', site).href}</loc>
-  </url>
+${['/', ...writing.map(post => post.url)].map(path => `  <url><loc>${xml(new URL(path, site).href)}</loc></url>`).join('\n')}
 </urlset>
 `,
   { headers: { 'Content-Type': 'application/xml; charset=utf-8' } },
