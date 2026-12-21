@@ -5,7 +5,9 @@ import CareerTimeline from '../components/CareerTimeline.astro';
 import PlacesMap from '../components/PlacesMap.astro';
 import Questions from '../components/Questions.astro';
 import person from '../data/person.json';
+import organizations from '../data/organizations.json';
 import questions from '../data/questions.json';
+import { writing } from '../lib/writing';
 import '../styles.css';
 
 const title = 'Patrick Marcotte | Co-founder & CEO of Lessi';
@@ -38,7 +40,7 @@ const structuredData = [{
   description,
   inLanguage: 'en-US',
   mainEntity: { '@id': personId },
-}];
+}, ...organizations];
 ---
 
 <!doctype html>
@@ -118,8 +120,9 @@ const structuredData = [{
       <main id="main-content" tabindex="-1">
         <section aria-labelledby="now">
           <h2 id="now">Now</h2>
-          <p>Lessi, based in St.&nbsp;Paul, MN, USA, turns district guidance and student IEPs into instruction, progress, and growth. I co-founded it and serve as CEO.</p>
-          <p>Alongside Lessi, I take on fractional executive and advisory work. My largest client is an international school group, where I work with leadership on AI, product, and marketing. They were also my first, and we've worked together for more than six years.</p>
+          <p><a href="https://lessi.ai">Lessi</a>, based in St.&nbsp;Paul, MN, USA, turns district guidance and student IEPs into instruction, progress, and growth. I co-founded it and serve as CEO.</p>
+          <p>Alongside Lessi, I take on fractional executive and advisory work through <a href="https://dirigoinsights.com">Dirigo Insights</a>, the independent consulting practice I established in 2019. My largest client is <a href="https://globalschools.com/">Global Schools Group</a>, where I work with leadership on AI, product, and marketing. They were also my first client, and our advisory relationship began in 2019.</p>
+          <p>At Dirigo, we also built <a href="https://copyline.io">Copyline</a>, a workspace for marketing copy. <a href="https://chartpeople.com">ChartPeople</a> is my separate public-data project, rooted in behavior science and learning to build software.</p>
           <p>I believe in learning through hands-on experience, and I occasionally write and present about what I’m learning.</p>
         </section>
 
@@ -146,7 +149,7 @@ const structuredData = [{
               <div class="what">
                 <a class="org" href="https://chartpeople.com">ChartPeople</a>
                 <span class="role">Founder</span>
-                <p>When COVID hit in March 2020, I launched ChartPeople's dashboards with county, state, and national data. They reached more than 10,000 users.</p>
+                <p>When COVID hit in March 2020, I launched ChartPeople's dashboards with county, state, and national data. They reached more than 10,000 users. The project grew out of our Chicago Data work and continues with public-data dashboards using Standard Celeration Charts, a method from behavior science for comparing change over time. <a href="https://www.chartpeople.com/about/">Our story</a> describes how making the charts by hand led us to learn web and software development.</p>
               </div>
             </li>
             <li>
@@ -170,6 +173,23 @@ const structuredData = [{
             <li><span class="org-sm">Executive Education, Design Thinking</span> <span class="role">Kellogg School of Management, Northwestern</span></li>
           </ul>
         </section>
+
+        {writing.length > 0 && (
+          <section aria-labelledby="writing">
+            <h2 id="writing">Writing</h2>
+            <ul class="ledger">
+              {writing.map(post => (
+                <li>
+                  <time class="when" datetime={post.published}>{post.published}</time>
+                  <div class="what">
+                    <a class="org" href={post.url}>{post.title}</a>
+                    <p>{post.description}</p>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <Questions />
 

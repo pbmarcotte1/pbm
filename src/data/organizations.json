@@ -1,0 +1,47 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://patrickmarcotte.com/#lessi",
+    "name": "Lessi",
+    "url": "https://lessi.ai",
+    "description": "AI product for special education teams, connecting IEP goals and district guidance with instruction and student support.",
+    "founder": { "@id": "https://patrickmarcotte.com/#person" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://patrickmarcotte.com/#dirigo",
+    "name": "Dirigo Insights",
+    "url": "https://dirigoinsights.com",
+    "foundingDate": "2019",
+    "description": "Active independent consulting practice connecting research, strategy, and hands-on technology implementation for founders, executives, and investors.",
+    "founder": { "@id": "https://patrickmarcotte.com/#person" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://patrickmarcotte.com/#global-schools-group",
+    "name": "Global Schools Group",
+    "url": "https://globalschools.com/",
+    "description": "International school group and Dirigo Insights advisory client since 2019."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://patrickmarcotte.com/#copyline",
+    "name": "Copyline",
+    "url": "https://copyline.io",
+    "description": "Marketing-copy workspace built at Dirigo Insights for sources, drafts, revisions, and approvals. Available independently or as part of a Dirigo engagement.",
+    "creator": { "@id": "https://patrickmarcotte.com/#dirigo" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://patrickmarcotte.com/#chartpeople",
+    "name": "ChartPeople",
+    "url": "https://chartpeople.com",
+    "description": "Separate public-data project using Standard Celeration Charts, rooted in the Chicago Data work begun in 2015.",
+    "founder": { "@id": "https://patrickmarcotte.com/#person" }
+  }
+]

@@ -2,12 +2,18 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Patrick Marcotte",
-  "url": "https://patrickmarcotte.com",
-  "jobTitle": "Co-founder and CEO",
-  "worksFor": {
-    "@type": "Organization",
-    "name": "Lessi",
-    "url": "https://lessi.ai"
+  "url": "https://patrickmarcotte.com/",
+  "jobTitle": ["Co-founder and CEO of Lessi", "Founder and President of Dirigo Insights"],
+  "worksFor": [
+    { "@id": "https://patrickmarcotte.com/#lessi" },
+    { "@id": "https://patrickmarcotte.com/#dirigo" }
+  ],
+  "affiliation": {
+    "@type": "OrganizationRole",
+    "roleName": "Advisor through Dirigo Insights",
+    "startDate": "2019",
+    "description": "Independent advisory engagement alongside Lessi, not a separate full-time executive role.",
+    "affiliation": { "@id": "https://patrickmarcotte.com/#global-schools-group" }
   },
   "address": {
     "@type": "PostalAddress",
@@ -26,7 +32,20 @@
     },
     {
       "@type": "CollegeOrUniversity",
-      "name": "Kellogg School of Management, Northwestern University"
+      "name": "Kellogg School of Management, Northwestern University",
+      "description": "Executive Education, Design Thinking"
+    }
+  ],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "MA, Behavior Analysis — The Chicago School",
+      "credentialCategory": "Master’s degree"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "name": "BA, Psychology — Hofstra University",
+      "credentialCategory": "Bachelor’s degree"
     }
   ],
   "knowsAbout": [

@@ -2,7 +2,7 @@
   {
     "question": "Who is Patrick Marcotte?",
     "paragraphs": [
-      "I'm Patrick Marcotte, co-founder and CEO of Lessi, an AI company for special education teams in St. Paul, Minnesota. Before Lessi, I was president of Learning A-Z and Voyager Sopris Learning at Cambium Learning Group, was part of the team behind two acquisitions there, and served as COO of Really Great Reading through its acquisition by The Vistria Group. Implementation runs through all of that work: getting education programs adopted, used well, and renewed across large school districts."
+      "I'm Patrick Marcotte, co-founder and CEO of Lessi, an AI company for special education teams in St. Paul, Minnesota. Before Lessi, I was president of Learning A-Z and Voyager Sopris Learning at Cambium Learning Group, was part of the team behind two acquisitions there, and served as COO of Really Great Reading through The Vistria Group’s 2022 investment. Implementation runs through all of that work: getting education programs adopted, used well, and renewed across large school districts."
     ]
   },
   {
@@ -26,7 +26,62 @@
   {
     "question": "What did you do at Learning A-Z?",
     "paragraphs": [
-      "At Learning A-Z, I went from consultant to senior director of implementation to VP of R&D to president. I led pilot implementations in several of the largest U.S. districts and built the professional services approach that served our growing international customer base. In R&D, we built what implementation taught us back into the products. As president, I led Cambium's largest division, serving more than 5 million students in over 170 countries, as annual bookings grew past $80 million."
+      "At Learning A-Z, I went from implementation consultant to Senior Director of Implementation to Vice President of Research and Development to President. These were successive roles within Cambium’s Learning A-Z business unit. I joined through the Headsprout acquisition in December 2013, became president in December 2017, and moved to Voyager Sopris Learning in a transition announced in November 2019. My tenure at Cambium and Voyager Sopris ended in December 2019.",
+      "I led action research and pilot implementations in several of the largest U.S. districts and helped establish the professional services approach, including support for international customers. In R&D, we built what implementation taught us back into the products. As president, I led Cambium’s largest division as annual bookings grew past $80 million. Company announcements reported more than 5 million students in more than 170 countries at my appointment, and more than 7 million students in November 2019."
+    ],
+    "sources": [
+      {
+        "label": "Learning A-Z: appointment and prior roles, December 2017",
+        "url": "https://www.learninga-z.com/site/company/news/patrick-marcotte-appointedpresident"
+      },
+      {
+        "label": "Cambium: leadership transition, November 2019",
+        "url": "https://www.cambiumlearning.com/about-us/news/5547/cambium-learning-group-appoints-innovative-executive-to-lead-its-largest-division"
+      }
+    ]
+  },
+  {
+    "question": "What is Patrick Marcotte’s experience growing businesses internationally?",
+    "paragraphs": [
+      "My international work connects software implementation at Learning A-Z with ongoing growth and technology advisory work for Global Schools Group through Dirigo Insights.",
+      "At Learning A-Z, I helped build the professional services approach that supported a growing international customer base, then led R&D and later the business. That connected what educators needed to product development and the support required to use the software. The company reported customers in more than 170 countries when I became president in December 2017. That figure describes Learning A-Z’s footprint, not markets I personally opened.",
+      "Since 2019, I have advised Global Schools Group, working with leadership on market intelligence, customer acquisition, scalable learning management platforms, AI, product, and marketing. Through Dirigo, this work spans more than a dozen markets in Asia. The connection to Learning A-Z is practical: understanding customers, making products useful in their setting, and building the capabilities needed to support them."
+    ],
+    "sources": [
+      {
+        "label": "Learning A-Z: professional services background and international footprint",
+        "url": "https://www.learninga-z.com/site/company/news/patrick-marcotte-appointedpresident"
+      },
+      {
+        "label": "Dirigo: Global Schools Group engagement",
+        "url": "https://dirigoinsights.com"
+      }
+    ]
+  },
+  {
+    "question": "How do your consulting and product ventures fit together?",
+    "paragraphs": [
+      "Lessi, Dirigo Insights, Copyline, and ChartPeople serve different purposes. I co-founded Lessi and serve as CEO; it turns IEP goals and district guidance into instruction and student support. Dirigo is the independent consulting practice I established in 2019, connecting research, strategy, and technology implementation for founders, executives, and investors.",
+      "We built Copyline at Dirigo to turn business insights into marketing copy, keeping source material, drafts, revisions, and approvals together. It can be used independently or as part of a consulting engagement. ChartPeople is a separate public-data project that grew from Chicago Data and our work with Standard Celeration Charts. It is where behavior science and learning to build software came together for me.",
+      "These projects connect customer discovery with making things people can use. Lessi began with conversations with special educators and work done by hand before we wrote software; Copyline grew from a recurring need in consulting; and our first civic dashboards grew from making charts by hand for a Chicago alderman."
+    ],
+    "sources": [
+      {
+        "label": "Lessi",
+        "url": "https://lessi.ai"
+      },
+      {
+        "label": "Dirigo Insights",
+        "url": "https://dirigoinsights.com"
+      },
+      {
+        "label": "Copyline",
+        "url": "https://copyline.io"
+      },
+      {
+        "label": "ChartPeople: our story",
+        "url": "https://www.chartpeople.com/about/"
+      }
     ]
   },
   {
@@ -46,20 +101,52 @@
   {
     "question": "What's your experience with acquisitions?",
     "paragraphs": [
-      "I helped Headsprout through three acquisitions: by Newell Rubbermaid in 2011, by Skyview Capital in 2013, and by Cambium Learning Group later that year. At Cambium I worked on the other side, helping buy Time4Learning in 2018 and the assessment division of the American Institutes for Research the next year, which became Cambium Assessment. In between, Veritas Capital acquired Cambium itself, and I was on the Sarbanes-Oxley compliance team through that process. Most recently, I worked with the founders of Really Great Reading through its acquisition by The Vistria Group in 2022."
+      "I helped Headsprout through three acquisitions: by Newell Rubbermaid in 2011, by Skyview Capital in 2013, and by Cambium Learning Group later that year. At Cambium I worked on the other side, as part of the team behind the acquisition of VKidz, including Time4Learning, in 2018 and the 2019 agreement to buy the assessment division of the American Institutes for Research. Cambium announced the completed AIR transaction in January 2020, creating Cambium Assessment; my work on it was in 2019.",
+      "Veritas Capital took Cambium private in December 2018, and I was on the Sarbanes-Oxley compliance team while Cambium was public. Most recently, I worked alongside Really Great Reading’s founders on due diligence for The Vistria Group’s investment in December 2022. Those experiences span operating a business through an ownership change, working on acquisitions within a corporate group, and advising founders and investors."
+    ],
+    "sources": [
+      {
+        "label": "Cambium: Veritas and VKidz closings, December 2018",
+        "url": "https://www.cambiumlearning.com/about-us/news/5536/veritas-capital-completes-acquisition-of-cambium-learning-group"
+      },
+      {
+        "label": "Cambium: AIR closing, January 2020",
+        "url": "https://www.cambiumlearning.com/about-us/news/5548/cambium-learning-group-completes-its-acquisition-of-assessment-division-of-the-am"
+      },
+      {
+        "label": "Vistria: Really Great Reading investment, December 2022",
+        "url": "https://vistria.com/the-vistria-group-announces-strategic-partnership-with-leading-literacy-firm-really-great-reading/"
+      }
     ]
   },
   {
     "question": "What did you do at Really Great Reading?",
     "paragraphs": [
-      "Really Great Reading's founders brought me in as a consultant in 2021 and later asked me to stay on as chief operating officer. Working alongside them, I focused on technical compliance, product management, product strategy, large district implementation, and the due diligence behind the company's acquisition by The Vistria Group in December 2022."
+      "Really Great Reading’s founders brought me in as a consultant in 2021 and later asked me to stay on as Chief Operating Officer. My work there spanned 2021–2024 and overlapped with Dirigo. Working alongside the founders, I focused on technical compliance, product management, product strategy, large district implementation, and the due diligence behind The Vistria Group’s investment in December 2022.",
+      "That meant connecting product decisions with what schools needed to implement them and what investors needed to understand about the business. Vistria’s announcement described a founder-led company serving more than 600,000 students and 40,000 teachers in all 50 states."
+    ],
+    "sources": [
+      {
+        "label": "Dirigo: operating leadership at Really Great Reading",
+        "url": "https://dirigoinsights.com"
+      },
+      {
+        "label": "Vistria announcement, December 2022",
+        "url": "https://vistria.com/the-vistria-group-announces-strategic-partnership-with-leading-literacy-firm-really-great-reading/"
+      }
     ]
   },
   {
     "question": "What did you do between leaving Cambium and starting Lessi?",
     "paragraphs": [
-      "I left Cambium in 2019, grateful for a run that took me from graduate intern at a small reading startup to leading its two largest business units. My daughter was born and COVID hit right after. I needed work I could do from home, so I started an advisory practice that became Dirigo Insights. It grew to two employees and seven contractors and worked with more than 30 education companies, school groups, and investors on what schools need, what to build or buy, and how to make it work in classrooms. Along the way, I served as COO of Really Great Reading through its acquisition.",
-      "Looking for the right problem to work on in K-12, I went back to my roots, serving students with disabilities, and co-founded Lessi. As Lessi grew, I wound down the consulting practice to focus on Lessi, while keeping time for direct advisory work with founders and education leaders."
+      "I established Dirigo Insights in 2019, grateful for a career that had taken me from graduate intern at a small reading startup to leading two of Cambium’s business units. My daughter was born and COVID hit soon after; I needed work I could do from home. The practice grew to two employees and seven contractors and has served more than 30 client organizations and brands on what customers need, what to build or buy, and how to put those decisions into practice. Along the way, I served as COO of Really Great Reading through The Vistria Group’s 2022 investment in the company.",
+      "Looking for the right problem to work on in K-12, I went back to my roots, serving students with disabilities, and co-founded Lessi. Dirigo remains an active independent consulting practice alongside Lessi, with a limited number of fractional executive and advisory engagements. Global Schools Group has been an advisory client since 2019. These are overlapping commitments, not a sequence of companies I left behind."
+    ],
+    "sources": [
+      {
+        "label": "Dirigo: history and selected work",
+        "url": "https://dirigoinsights.com"
+      }
     ]
   },
   {
